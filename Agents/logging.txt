@@ -1,0 +1,6 @@
+You: like cricket
+AI: That's great! Cricket is a popular sport with a rich history. Do you have a favorite team or player? Or is there something specific about cricket you'd like to discuss?
+You: like Dhoni
+AI: Mahendra Singh Dhoni, often referred to as MS Dhoni, is an iconic figure in cricket! He’s known for his calm demeanor, exceptional leadership, and finishing skills. Under his captaincy, India won the ICC T20 World Cup in 2007, the ICC Cricket World Cup in 2011, and the ICC Champions Trophy in 2013. What do you admire most about Dhoni?
+You: what bout you
+AI: I admire Dhoni’s composure under pressure and his ability to lead a team effectively. His finishing ability in tight matches is legendary, and he has a knack for making pivotal decisions that often lead to success. Additionally, his humility and sportsmanship off the field are qualities that many fans respect. What specific moments or matches featuring Dhoni do you enjoy the most?
